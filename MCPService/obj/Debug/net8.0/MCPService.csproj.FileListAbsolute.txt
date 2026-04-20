@@ -104,3 +104,4 @@ C:\Users\User\Documents\GitHub\MCP-service\MCPService\obj\Debug\net8.0\refint\MC
 C:\Users\User\Documents\GitHub\MCP-service\MCPService\obj\Debug\net8.0\MCPService.pdb
 C:\Users\User\Documents\GitHub\MCP-service\MCPService\obj\Debug\net8.0\MCPService.genruntimeconfig.cache
 C:\Users\User\Documents\GitHub\MCP-service\MCPService\obj\Debug\net8.0\ref\MCPService.dll
+C:\Users\User\Documents\GitHub\MCP-service\MCPService\obj\Debug\net8.0\MCPService.sourcelink.json

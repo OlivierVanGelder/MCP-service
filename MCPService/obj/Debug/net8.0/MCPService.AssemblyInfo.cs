@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MCPService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2bb96ad3647c5fb4bcec75517ca88d4472e9abc")]
 [assembly: System.Reflection.AssemblyProductAttribute("MCPService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MCPService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,10 +1,14 @@
 using Microsoft.EntityFrameworkCore;
-
-public class AppDbContext : DbContext
+using MCPService.Models;
+namespace MCPService.Data
 {
-    public DbSet<User> Users { get; set; }
-    public DbSet<Document> Documents { get; set; }
 
-    public AppDbContext(DbContextOptions<AppDbContext> options)
-        : base(options) { }
+    public class AppDbContext : DbContext
+    {
+        public DbSet<User> Users { get; set; }
+        public DbSet<Document> Documents { get; set; }
+
+        public AppDbContext(DbContextOptions<AppDbContext> options)
+            : base(options) { }
+    }
 }
